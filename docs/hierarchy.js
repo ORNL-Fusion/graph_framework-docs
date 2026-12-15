@@ -50,6 +50,7 @@ var hierarchy =
           ] ],
           [ "graph::add_node< T, SAFE_MATH >", "classgraph_1_1add__node.html", null ],
           [ "graph::arctan_node< T, SAFE_MATH >", "classgraph_1_1arctan__node.html", null ],
+          [ "graph::cyl_bessel_j_node< T, SAFE_MATH >", "classgraph_1_1cyl__bessel__j__node.html", null ],
           [ "graph::divide_node< T, SAFE_MATH >", "classgraph_1_1divide__node.html", null ],
           [ "graph::hypot_node< T, SAFE_MATH >", "classgraph_1_1hypot__node.html", null ],
           [ "graph::index_1D_node< T, SAFE_MATH >", "classgraph_1_1index__1D__node.html", null ],
@@ -212,7 +213,8 @@ var hierarchy =
       [ "solver::split_simplextic< DISPERSION_FUNCTION >", "classsolver_1_1split__simplextic.html", null ]
     ] ],
     [ "std::vector", null, [
-      [ "backend::buffer< T >", "classbackend_1_1buffer.html", null ]
+      [ "backend::buffer< T >", "classbackend_1_1buffer.html", null ],
+      [ "buffer< T >", "classbuffer.html", null ]
     ] ],
     [ "dispersion::z_function&lt; T, SAFE_MATH &gt;", "classdispersion_1_1z__function.html", null ],
     [ "dispersion::z_function&lt; T, false &gt;", "classdispersion_1_1z__function.html", [

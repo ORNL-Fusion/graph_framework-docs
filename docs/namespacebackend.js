@@ -3,6 +3,7 @@ var namespacebackend =
     [ "buffer", "classbackend_1_1buffer.html", "classbackend_1_1buffer" ],
     [ "atan", "namespacebackend.html#a77587c1f530f3aaf1722ae3a26143c6d", null ],
     [ "copysign", "namespacebackend.html#aeb49009a8e50c7fd3ee5d0ad4b20b9c7", null ],
+    [ "cyl_bessel_j", "namespacebackend.html#a25cddaf5bce860f781023509c8ad07e7", null ],
     [ "fma", "namespacebackend.html#a07b983b9ede20904a6a0c6ff783ba5b5", null ],
     [ "hypot", "namespacebackend.html#aedb8028cd6f07b7ca51a1ebc96515667", null ],
     [ "max", "namespacebackend.html#a63b5cd19a61729666865b65911e7411f", null ],

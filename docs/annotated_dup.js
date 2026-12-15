@@ -75,6 +75,7 @@ var annotated_dup =
       [ "erfi_node", "classgraph_1_1erfi__node.html", "classgraph_1_1erfi__node" ],
       [ "hypot_node", "classgraph_1_1hypot__node.html", "classgraph_1_1hypot__node" ],
       [ "copysign_node", "classgraph_1_1copysign__node.html", "classgraph_1_1copysign__node" ],
+      [ "cyl_bessel_j_node", "classgraph_1_1cyl__bessel__j__node.html", "classgraph_1_1cyl__bessel__j__node" ],
       [ "leaf_node", "classgraph_1_1leaf__node.html", "classgraph_1_1leaf__node" ],
       [ "index_node", "classgraph_1_1index__node.html", "classgraph_1_1index__node" ],
       [ "constant_node", "classgraph_1_1constant__node.html", "classgraph_1_1constant__node" ],
@@ -185,6 +186,7 @@ var annotated_dup =
       [ "converge_item", "classworkflow_1_1converge__item.html", "classworkflow_1_1converge__item" ],
       [ "manager", "classworkflow_1_1manager.html", "classworkflow_1_1manager" ]
     ] ],
+    [ "buffer", "classbuffer.html", "classbuffer" ],
     [ "dummy", "classdummy.html", "classdummy" ],
     [ "gold_data", "classgold__data.html", "classgold__data" ],
     [ "graph_c_context", "structgraph__c__context.html", "structgraph__c__context" ],

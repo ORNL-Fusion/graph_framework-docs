@@ -710,9 +710,9 @@ $(function(){initNavTree('cuda__context_8hpp_source.html','',''); });
 <div class="line"><a id="l00668" name="l00668"></a><span class="lineno">  668</span>            }</div>
 <div class="line"><a id="l00669" name="l00669"></a><span class="lineno">  669</span> </div>
 <div class="line"><a id="l00670" name="l00670"></a><span class="lineno">  670</span>            std::vector&lt;size_t&gt; sizes;</div>
-<div class="line"><a id="l00671" name="l00671"></a><span class="lineno">  671</span>            <span class="keywordflow">for</span> (CUdeviceptr &amp;buffer : buffers) {</div>
+<div class="line"><a id="l00671" name="l00671"></a><span class="lineno">  671</span>            <span class="keywordflow">for</span> (CUdeviceptr &amp;<a class="code hl_class" href="classbuffer.html">buffer</a> : buffers) {</div>
 <div class="line"><a id="l00672" name="l00672"></a><span class="lineno">  672</span>                <span class="keywordtype">size_t</span> size;</div>
-<div class="line"><a id="l00673" name="l00673"></a><span class="lineno">  673</span>                check_error(cuMemGetAddressRange(NULL, &amp;size, buffer),</div>
+<div class="line"><a id="l00673" name="l00673"></a><span class="lineno">  673</span>                check_error(cuMemGetAddressRange(NULL, &amp;size, <a class="code hl_class" href="classbuffer.html">buffer</a>),</div>
 <div class="line"><a id="l00674" name="l00674"></a><span class="lineno">  674</span>                            <span class="stringliteral">&quot;cuMemGetAddressRange&quot;</span>);</div>
 <div class="line"><a id="l00675" name="l00675"></a><span class="lineno">  675</span>                sizes.push_back(size);</div>
 <div class="line"><a id="l00676" name="l00676"></a><span class="lineno">  676</span>            }</div>
@@ -779,9 +779,9 @@ $(function(){initNavTree('cuda__context_8hpp_source.html','',''); });
 <div class="line"><a id="l00739" name="l00739"></a><span class="lineno">  739</span>            }</div>
 <div class="line"><a id="l00740" name="l00740"></a><span class="lineno">  740</span> </div>
 <div class="line"><a id="l00741" name="l00741"></a><span class="lineno">  741</span>            std::vector&lt;size_t&gt; sizes;</div>
-<div class="line"><a id="l00742" name="l00742"></a><span class="lineno">  742</span>            <span class="keywordflow">for</span> (CUdeviceptr &amp;buffer : sources) {</div>
+<div class="line"><a id="l00742" name="l00742"></a><span class="lineno">  742</span>            <span class="keywordflow">for</span> (CUdeviceptr &amp;<a class="code hl_class" href="classbuffer.html">buffer</a> : sources) {</div>
 <div class="line"><a id="l00743" name="l00743"></a><span class="lineno">  743</span>                <span class="keywordtype">size_t</span> size;</div>
-<div class="line"><a id="l00744" name="l00744"></a><span class="lineno">  744</span>                check_error(cuMemGetAddressRange(NULL, &amp;size, buffer),</div>
+<div class="line"><a id="l00744" name="l00744"></a><span class="lineno">  744</span>                check_error(cuMemGetAddressRange(NULL, &amp;size, <a class="code hl_class" href="classbuffer.html">buffer</a>),</div>
 <div class="line"><a id="l00745" name="l00745"></a><span class="lineno">  745</span>                            <span class="stringliteral">&quot;cuMemGetAddressRange&quot;</span>);</div>
 <div class="line"><a id="l00746" name="l00746"></a><span class="lineno">  746</span>                sizes.push_back(size);</div>
 <div class="line"><a id="l00747" name="l00747"></a><span class="lineno">  747</span>            }</div>
@@ -1438,6 +1438,7 @@ $(function(){initNavTree('cuda__context_8hpp_source.html','',''); });
 <div class="line"><a id="l01434" name="l01434"></a><span class="lineno"> 1434</span>}</div>
 <div class="line"><a id="l01435" name="l01435"></a><span class="lineno"> 1435</span> </div>
 <div class="line"><a id="l01436" name="l01436"></a><span class="lineno"> 1436</span><span class="preprocessor">#endif </span><span class="comment">/* cuda_context_h */</span><span class="preprocessor"></span></div>
+<div class="ttc" id="aclassbuffer_html"><div class="ttname"><a href="classbuffer.html">buffer</a></div><div class="ttdoc">2D array.</div><div class="ttdef"><b>Definition</b> cyl_bessel_j_test.cpp:25</div></div>
 <div class="ttc" id="aclassgpu_1_1cuda__context_html_a03b988fafa3348149f749e14eeb484c2"><div class="ttname"><a href="classgpu_1_1cuda__context.html#a03b988fafa3348149f749e14eeb484c2">gpu::cuda_context::get_buffer</a></div><div class="ttdeci">T * get_buffer(graph::shared_leaf&lt; T, SAFE_MATH &gt; &amp;node)</div><div class="ttdoc">Get the buffer for a node.</div><div class="ttdef"><b>Definition</b> cuda_context.hpp:1430</div></div>
 <div class="ttc" id="aclassgpu_1_1cuda__context_html_a0f2e49a1501f0f797881727f755ffdab"><div class="ttname"><a href="classgpu_1_1cuda__context.html#a0f2e49a1501f0f797881727f755ffdab">gpu::cuda_context::~cuda_context</a></div><div class="ttdeci">~cuda_context()</div><div class="ttdoc">Cuda context destructor.</div><div class="ttdef"><b>Definition</b> cuda_context.hpp:156</div></div>
 <div class="ttc" id="aclassgpu_1_1cuda__context_html_a2d578f291c191560b6c374eeb9a6099d"><div class="ttname"><a href="classgpu_1_1cuda__context.html#a2d578f291c191560b6c374eeb9a6099d">gpu::cuda_context::remaining_const_memory</a></div><div class="ttdeci">int remaining_const_memory</div><div class="ttdoc">Remaining constant memory in bytes.</div><div class="ttdef"><b>Definition</b> cuda_context.hpp:117</div></div>

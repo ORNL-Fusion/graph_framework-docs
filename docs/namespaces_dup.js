@@ -12,6 +12,11 @@ var namespaces_dup =
     [ "output", "namespaceoutput.html", "namespaceoutput" ],
     [ "solver", "namespacesolver.html", "namespacesolver" ],
     [ "special", "namespacespecial.html", [
+      [ "bessel_jn", "namespacespecial.html#ac7e9d63e3a0ff752a7be83681afbfd8f", null ],
+      [ "bessel_jn_work", "namespacespecial.html#a09dedd26865a383e5a63f77a07efc3b8", null ],
+      [ "cyl_bessel_ij_series", "namespacespecial.html#af508334f445c71b0c169f596ed33c075", null ],
+      [ "cyl_bessel_j", "namespacespecial.html#aa8ebfab5ebf6f52d502fb38ddc1dab8a", null ],
+      [ "cyl_bessel_jn_asymp", "namespacespecial.html#abd1b9919ff29521e54fe0678fcb10015", null ],
       [ "erf_complex", "namespacespecial.html#a8ce757af89efe1eb7d5d7e2db3417d2a", null ],
       [ "erfcx", "namespacespecial.html#a10f528f21ccf35bdd62313a27a82dfae", null ],
       [ "erfcx", "namespacespecial.html#a525036c1afeb664e7f05413aa1e64343", null ],

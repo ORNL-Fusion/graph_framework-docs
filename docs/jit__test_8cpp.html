@@ -112,6 +112,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a27b34348d63e1712a46eef8cd89f8234" id="r_a27b34348d63e1712a46eef8cd89f8234"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T&gt; </td></tr>
 <tr class="memitem:a27b34348d63e1712a46eef8cd89f8234 template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a27b34348d63e1712a46eef8cd89f8234">compile</a> (<a class="el" href="namespacegraph.html#afddeecf4ea478ca3b3a9fadca5908380">graph::input_nodes</a>&lt; T &gt; inputs, <a class="el" href="namespacegraph.html#a0639aa319ec65381f7ccd6c226d17a49">graph::output_nodes</a>&lt; T &gt; outputs, <a class="el" href="namespacegraph.html#a438f33b9043abbf04470816dc29dfa68">graph::map_nodes</a>&lt; T &gt; setters, const T expected, const T tolerance)</td></tr>
 <tr class="memdesc:a27b34348d63e1712a46eef8cd89f8234"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile kernal and check the result of the output.  <br /></td></tr>
+<tr class="memitem:acb0b47ce1208e68a3598a21b83baabc9" id="r_acb0b47ce1208e68a3598a21b83baabc9"><td class="memTemplParams" colspan="2">template&lt;std::floating_point T&gt; </td></tr>
+<tr class="memitem:acb0b47ce1208e68a3598a21b83baabc9 template"><td class="memItemLeft" align="right" valign="top">constexpr T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acb0b47ce1208e68a3598a21b83baabc9">bessel_tol</a> ()</td></tr>
+<tr class="memdesc:acb0b47ce1208e68a3598a21b83baabc9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bessel function tolarance.  <br /></td></tr>
 <tr class="memitem:a019f963c149855d7b241b5c671ec5c55" id="r_a019f963c149855d7b241b5c671ec5c55"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T&gt; </td></tr>
 <tr class="memitem:a019f963c149855d7b241b5c671ec5c55 template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a019f963c149855d7b241b5c671ec5c55">run_math_tests</a> ()</td></tr>
 <tr class="memdesc:a019f963c149855d7b241b5c671ec5c55"><td class="mdescLeft">&#160;</td><td class="mdescRight">Run tests to test simple math operations are the same.  <br /></td></tr>
@@ -130,6 +133,36 @@ Functions</h2></td></tr>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Tests for the jit code. </p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="acb0b47ce1208e68a3598a21b83baabc9" name="acb0b47ce1208e68a3598a21b83baabc9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acb0b47ce1208e68a3598a21b83baabc9">&#9670;&#160;</a></span>bessel_tol()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T bessel_tol </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Bessel function tolarance. </p>
+<dl class="section return"><dt>Returns</dt><dd>Tolarance used for bessel function test. </dd></dl>
+
+</div>
+</div>
 <a id="a9d1cdf1e2fc09e3330b0f3739b57c53c" name="a9d1cdf1e2fc09e3330b0f3739b57c53c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9d1cdf1e2fc09e3330b0f3739b57c53c">&#9670;&#160;</a></span>check()</h2>
 

@@ -127,7 +127,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a924eec82d8c8543ab99e5ef07c2793b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct a buffer backend with a size.  <br /></td></tr>
 <tr class="memitem:a8d33b18ea66fdefc82366395bdcea3da" id="r_a8d33b18ea66fdefc82366395bdcea3da"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8d33b18ea66fdefc82366395bdcea3da">buffer</a> (const std::vector&lt; T &gt; &amp;d)</td></tr>
 <tr class="memdesc:a8d33b18ea66fdefc82366395bdcea3da"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct a buffer backend from a vector.  <br /></td></tr>
-<tr class="memitem:a3aba86f4aabdc99f9d73b8774f5dbace" id="r_a3aba86f4aabdc99f9d73b8774f5dbace"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3aba86f4aabdc99f9d73b8774f5dbace">buffer</a> (const buffer &amp;d)</td></tr>
+<tr class="memitem:a3aba86f4aabdc99f9d73b8774f5dbace" id="r_a3aba86f4aabdc99f9d73b8774f5dbace"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3aba86f4aabdc99f9d73b8774f5dbace">buffer</a> (const <a class="el" href="classbuffer.html">buffer</a> &amp;d)</td></tr>
 <tr class="memdesc:a3aba86f4aabdc99f9d73b8774f5dbace"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct a buffer backend from a buffer backend.  <br /></td></tr>
 <tr class="memitem:abaf1077c9de9c892c4d5e48e945d5777" id="r_abaf1077c9de9c892c4d5e48e945d5777"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abaf1077c9de9c892c4d5e48e945d5777">buffer</a> (const T <a class="el" href="namespacebackend.html#a4e5f0b7330f1261e15c6ff277d18e62f">min</a>, const T dx, const size_t num)</td></tr>
 <tr class="memdesc:abaf1077c9de9c892c4d5e48e945d5777"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct a buffer backend linearly.  <br /></td></tr>
@@ -173,49 +173,53 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>erfi</b> ()</td></tr>
 <tr class="memdesc:a23d8626d9b1c8f8f68a25394ed2e6552"><td class="mdescLeft">&#160;</td><td class="mdescRight">Take erfi. <br /></td></tr>
 <tr class="memitem:a46dbcf3bf4e55c8f2cc9d65fb8016ce1" id="r_a46dbcf3bf4e55c8f2cc9d65fb8016ce1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a46dbcf3bf4e55c8f2cc9d65fb8016ce1">is_normal</a> () const</td></tr>
 <tr class="memdesc:a46dbcf3bf4e55c8f2cc9d65fb8016ce1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check for normal values.  <br /></td></tr>
-<tr class="memitem:a67996267fd61a7f6932cdeb75b722859" id="r_a67996267fd61a7f6932cdeb75b722859"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a67996267fd61a7f6932cdeb75b722859">index_row</a> (const size_t index, const size_t num_columns)</td></tr>
+<tr class="memitem:a67996267fd61a7f6932cdeb75b722859" id="r_a67996267fd61a7f6932cdeb75b722859"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classbuffer.html">buffer</a>&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a67996267fd61a7f6932cdeb75b722859">index_row</a> (const size_t index, const size_t num_columns)</td></tr>
 <tr class="memdesc:a67996267fd61a7f6932cdeb75b722859"><td class="mdescLeft">&#160;</td><td class="mdescRight">Index row.  <br /></td></tr>
-<tr class="memitem:acdfd926b4f725a4fb850a4cdd9d3e40b" id="r_acdfd926b4f725a4fb850a4cdd9d3e40b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acdfd926b4f725a4fb850a4cdd9d3e40b">index_column</a> (const size_t index, const size_t num_columns)</td></tr>
+<tr class="memitem:acdfd926b4f725a4fb850a4cdd9d3e40b" id="r_acdfd926b4f725a4fb850a4cdd9d3e40b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classbuffer.html">buffer</a>&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acdfd926b4f725a4fb850a4cdd9d3e40b">index_column</a> (const size_t index, const size_t num_columns)</td></tr>
 <tr class="memdesc:acdfd926b4f725a4fb850a4cdd9d3e40b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Index column.  <br /></td></tr>
-<tr class="memitem:abab248cb0417c1853e12401d36a29efe" id="r_abab248cb0417c1853e12401d36a29efe"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abab248cb0417c1853e12401d36a29efe">add_row</a> (const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;x)</td></tr>
+<tr class="memitem:abab248cb0417c1853e12401d36a29efe" id="r_abab248cb0417c1853e12401d36a29efe"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abab248cb0417c1853e12401d36a29efe">add_row</a> (const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;x)</td></tr>
 <tr class="memdesc:abab248cb0417c1853e12401d36a29efe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add row operation.  <br /></td></tr>
-<tr class="memitem:a171acd247383ed97f6597910d03e01c7" id="r_a171acd247383ed97f6597910d03e01c7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a171acd247383ed97f6597910d03e01c7">add_col</a> (const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;x)</td></tr>
+<tr class="memitem:a171acd247383ed97f6597910d03e01c7" id="r_a171acd247383ed97f6597910d03e01c7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a171acd247383ed97f6597910d03e01c7">add_col</a> (const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;x)</td></tr>
 <tr class="memdesc:a171acd247383ed97f6597910d03e01c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add col operation.  <br /></td></tr>
-<tr class="memitem:a08d3cb33ac7c972ca35e89a754475eeb" id="r_a08d3cb33ac7c972ca35e89a754475eeb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a08d3cb33ac7c972ca35e89a754475eeb">subtract_row</a> (const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;x)</td></tr>
+<tr class="memitem:a08d3cb33ac7c972ca35e89a754475eeb" id="r_a08d3cb33ac7c972ca35e89a754475eeb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a08d3cb33ac7c972ca35e89a754475eeb">subtract_row</a> (const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;x)</td></tr>
 <tr class="memdesc:a08d3cb33ac7c972ca35e89a754475eeb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Subtract row operation.  <br /></td></tr>
-<tr class="memitem:abd4be594bf2cab4de961480813a3c703" id="r_abd4be594bf2cab4de961480813a3c703"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abd4be594bf2cab4de961480813a3c703">subtract_col</a> (const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;x)</td></tr>
+<tr class="memitem:abd4be594bf2cab4de961480813a3c703" id="r_abd4be594bf2cab4de961480813a3c703"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abd4be594bf2cab4de961480813a3c703">subtract_col</a> (const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;x)</td></tr>
 <tr class="memdesc:abd4be594bf2cab4de961480813a3c703"><td class="mdescLeft">&#160;</td><td class="mdescRight">Subtract col operation.  <br /></td></tr>
-<tr class="memitem:a0b9ee32e613c69344680682240118f35" id="r_a0b9ee32e613c69344680682240118f35"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0b9ee32e613c69344680682240118f35">multiply_row</a> (const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;x)</td></tr>
+<tr class="memitem:a0b9ee32e613c69344680682240118f35" id="r_a0b9ee32e613c69344680682240118f35"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0b9ee32e613c69344680682240118f35">multiply_row</a> (const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;x)</td></tr>
 <tr class="memdesc:a0b9ee32e613c69344680682240118f35"><td class="mdescLeft">&#160;</td><td class="mdescRight">Multiply row operation.  <br /></td></tr>
-<tr class="memitem:abdf3a0672a195b5c65919baad51d5a82" id="r_abdf3a0672a195b5c65919baad51d5a82"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abdf3a0672a195b5c65919baad51d5a82">multiply_col</a> (const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;x)</td></tr>
+<tr class="memitem:abdf3a0672a195b5c65919baad51d5a82" id="r_abdf3a0672a195b5c65919baad51d5a82"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abdf3a0672a195b5c65919baad51d5a82">multiply_col</a> (const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;x)</td></tr>
 <tr class="memdesc:abdf3a0672a195b5c65919baad51d5a82"><td class="mdescLeft">&#160;</td><td class="mdescRight">Multiply col operation.  <br /></td></tr>
-<tr class="memitem:ac1ae2c9b6bbf2047cb07237f2d35cd11" id="r_ac1ae2c9b6bbf2047cb07237f2d35cd11"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac1ae2c9b6bbf2047cb07237f2d35cd11">divide_row</a> (const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;x)</td></tr>
+<tr class="memitem:ac1ae2c9b6bbf2047cb07237f2d35cd11" id="r_ac1ae2c9b6bbf2047cb07237f2d35cd11"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac1ae2c9b6bbf2047cb07237f2d35cd11">divide_row</a> (const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;x)</td></tr>
 <tr class="memdesc:ac1ae2c9b6bbf2047cb07237f2d35cd11"><td class="mdescLeft">&#160;</td><td class="mdescRight">Divide row operation.  <br /></td></tr>
-<tr class="memitem:a97b30248ef9a5b7b9da48822e0929d14" id="r_a97b30248ef9a5b7b9da48822e0929d14"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a97b30248ef9a5b7b9da48822e0929d14">divide_col</a> (const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;x)</td></tr>
+<tr class="memitem:a97b30248ef9a5b7b9da48822e0929d14" id="r_a97b30248ef9a5b7b9da48822e0929d14"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a97b30248ef9a5b7b9da48822e0929d14">divide_col</a> (const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;x)</td></tr>
 <tr class="memdesc:a97b30248ef9a5b7b9da48822e0929d14"><td class="mdescLeft">&#160;</td><td class="mdescRight">Divide col operation.  <br /></td></tr>
-<tr class="memitem:aac867a498290ca39440b5da6d4627d42" id="r_aac867a498290ca39440b5da6d4627d42"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aac867a498290ca39440b5da6d4627d42">min_row</a> (const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;x)</td></tr>
+<tr class="memitem:aac867a498290ca39440b5da6d4627d42" id="r_aac867a498290ca39440b5da6d4627d42"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aac867a498290ca39440b5da6d4627d42">min_row</a> (const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;x)</td></tr>
 <tr class="memdesc:aac867a498290ca39440b5da6d4627d42"><td class="mdescLeft">&#160;</td><td class="mdescRight">Min row operation.  <br /></td></tr>
-<tr class="memitem:abe61d35f16c554c4ac1bf4707e128ad3" id="r_abe61d35f16c554c4ac1bf4707e128ad3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abe61d35f16c554c4ac1bf4707e128ad3">min_col</a> (const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;x)</td></tr>
+<tr class="memitem:abe61d35f16c554c4ac1bf4707e128ad3" id="r_abe61d35f16c554c4ac1bf4707e128ad3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abe61d35f16c554c4ac1bf4707e128ad3">min_col</a> (const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;x)</td></tr>
 <tr class="memdesc:abe61d35f16c554c4ac1bf4707e128ad3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Min col operation.  <br /></td></tr>
-<tr class="memitem:acd4df34546d380ab1653d34a45de58d6" id="r_acd4df34546d380ab1653d34a45de58d6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acd4df34546d380ab1653d34a45de58d6">atan_row</a> (const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;x)</td></tr>
+<tr class="memitem:acd4df34546d380ab1653d34a45de58d6" id="r_acd4df34546d380ab1653d34a45de58d6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acd4df34546d380ab1653d34a45de58d6">atan_row</a> (const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;x)</td></tr>
 <tr class="memdesc:acd4df34546d380ab1653d34a45de58d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Atan row operation.  <br /></td></tr>
-<tr class="memitem:ac7ae5b784cb028499d7582a8cb385245" id="r_ac7ae5b784cb028499d7582a8cb385245"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac7ae5b784cb028499d7582a8cb385245">atan_col</a> (const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;x)</td></tr>
+<tr class="memitem:ac7ae5b784cb028499d7582a8cb385245" id="r_ac7ae5b784cb028499d7582a8cb385245"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac7ae5b784cb028499d7582a8cb385245">atan_col</a> (const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;x)</td></tr>
 <tr class="memdesc:ac7ae5b784cb028499d7582a8cb385245"><td class="mdescLeft">&#160;</td><td class="mdescRight">Atan col operation.  <br /></td></tr>
-<tr class="memitem:ab02d833dc8ed0cab42ec6b6576d67acd" id="r_ab02d833dc8ed0cab42ec6b6576d67acd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab02d833dc8ed0cab42ec6b6576d67acd">pow_row</a> (const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;x)</td></tr>
+<tr class="memitem:ab02d833dc8ed0cab42ec6b6576d67acd" id="r_ab02d833dc8ed0cab42ec6b6576d67acd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab02d833dc8ed0cab42ec6b6576d67acd">pow_row</a> (const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;x)</td></tr>
 <tr class="memdesc:ab02d833dc8ed0cab42ec6b6576d67acd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pow row operation.  <br /></td></tr>
-<tr class="memitem:a880cf2c522c2e8339984a5d88247ab8b" id="r_a880cf2c522c2e8339984a5d88247ab8b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a880cf2c522c2e8339984a5d88247ab8b">pow_col</a> (const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;x)</td></tr>
+<tr class="memitem:a880cf2c522c2e8339984a5d88247ab8b" id="r_a880cf2c522c2e8339984a5d88247ab8b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a880cf2c522c2e8339984a5d88247ab8b">pow_col</a> (const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;x)</td></tr>
 <tr class="memdesc:a880cf2c522c2e8339984a5d88247ab8b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pow col operation.  <br /></td></tr>
-<tr class="memitem:a44d8fd1d8b7956ecc09fd5917fb2e2e7" id="r_a44d8fd1d8b7956ecc09fd5917fb2e2e7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a44d8fd1d8b7956ecc09fd5917fb2e2e7">hypot_row</a> (const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;x)</td></tr>
+<tr class="memitem:a44d8fd1d8b7956ecc09fd5917fb2e2e7" id="r_a44d8fd1d8b7956ecc09fd5917fb2e2e7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a44d8fd1d8b7956ecc09fd5917fb2e2e7">hypot_row</a> (const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;x)</td></tr>
 <tr class="memdesc:a44d8fd1d8b7956ecc09fd5917fb2e2e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hypot row operation.  <br /></td></tr>
-<tr class="memitem:ac6ba27ff87d478f909eb42976c7172e7" id="r_ac6ba27ff87d478f909eb42976c7172e7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac6ba27ff87d478f909eb42976c7172e7">hypot_col</a> (const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;x)</td></tr>
+<tr class="memitem:ac6ba27ff87d478f909eb42976c7172e7" id="r_ac6ba27ff87d478f909eb42976c7172e7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac6ba27ff87d478f909eb42976c7172e7">hypot_col</a> (const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;x)</td></tr>
 <tr class="memdesc:ac6ba27ff87d478f909eb42976c7172e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hypot col operation.  <br /></td></tr>
-<tr class="memitem:ac5f72dceeec2e5d8e2598945a8ee6699" id="r_ac5f72dceeec2e5d8e2598945a8ee6699"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac5f72dceeec2e5d8e2598945a8ee6699">copysign_row</a> (const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;x)</td></tr>
+<tr class="memitem:ac5f72dceeec2e5d8e2598945a8ee6699" id="r_ac5f72dceeec2e5d8e2598945a8ee6699"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac5f72dceeec2e5d8e2598945a8ee6699">copysign_row</a> (const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;x)</td></tr>
 <tr class="memdesc:ac5f72dceeec2e5d8e2598945a8ee6699"><td class="mdescLeft">&#160;</td><td class="mdescRight">copysign row operation.  <br /></td></tr>
-<tr class="memitem:a24c9e5583366f51e530c1acd6d367e89" id="r_a24c9e5583366f51e530c1acd6d367e89"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a24c9e5583366f51e530c1acd6d367e89">copysign_col</a> (const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;x)</td></tr>
+<tr class="memitem:a24c9e5583366f51e530c1acd6d367e89" id="r_a24c9e5583366f51e530c1acd6d367e89"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a24c9e5583366f51e530c1acd6d367e89">copysign_col</a> (const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;x)</td></tr>
 <tr class="memdesc:a24c9e5583366f51e530c1acd6d367e89"><td class="mdescLeft">&#160;</td><td class="mdescRight">copysign col operation.  <br /></td></tr>
-<tr class="memitem:a964cfecfdf5556fb8929010b5bd03316" id="r_a964cfecfdf5556fb8929010b5bd03316"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a964cfecfdf5556fb8929010b5bd03316">operator!</a> ()</td></tr>
+<tr class="memitem:ac19f3023f47f97dee303fd6a2e1cb647" id="r_ac19f3023f47f97dee303fd6a2e1cb647"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac19f3023f47f97dee303fd6a2e1cb647">cyl_bessel_j_row</a> (const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;x)</td></tr>
+<tr class="memdesc:ac19f3023f47f97dee303fd6a2e1cb647"><td class="mdescLeft">&#160;</td><td class="mdescRight">cyl_bessel_j row operation.  <br /></td></tr>
+<tr class="memitem:afe40ec6992150d11e0afd3a814ea7f1f" id="r_afe40ec6992150d11e0afd3a814ea7f1f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afe40ec6992150d11e0afd3a814ea7f1f">cyl_bessel_j_col</a> (const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;x)</td></tr>
+<tr class="memdesc:afe40ec6992150d11e0afd3a814ea7f1f"><td class="mdescLeft">&#160;</td><td class="mdescRight">cyl_bessel_j col operation.  <br /></td></tr>
+<tr class="memitem:a964cfecfdf5556fb8929010b5bd03316" id="r_a964cfecfdf5556fb8929010b5bd03316"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classbuffer.html">buffer</a>&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a964cfecfdf5556fb8929010b5bd03316">operator!</a> ()</td></tr>
 <tr class="memdesc:a964cfecfdf5556fb8929010b5bd03316"><td class="mdescLeft">&#160;</td><td class="mdescRight">Not operation.  <br /></td></tr>
-<tr class="memitem:abd78fa37fa6cd3e5cae33db6ef8598ce" id="r_abd78fa37fa6cd3e5cae33db6ef8598ce"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abd78fa37fa6cd3e5cae33db6ef8598ce">if_</a> (const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;t, const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;f)</td></tr>
+<tr class="memitem:abd78fa37fa6cd3e5cae33db6ef8598ce" id="r_abd78fa37fa6cd3e5cae33db6ef8598ce"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classbuffer.html">buffer</a>&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abd78fa37fa6cd3e5cae33db6ef8598ce">if_</a> (const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;t, const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;f)</td></tr>
 <tr class="memdesc:abd78fa37fa6cd3e5cae33db6ef8598ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply condition.  <br /></td></tr>
 <tr class="memitem:a54d8563529f8a2e77eb270dbe15f72c8" id="r_a54d8563529f8a2e77eb270dbe15f72c8"><td class="memItemLeft" align="right" valign="top"><a id="a54d8563529f8a2e77eb270dbe15f72c8" name="a54d8563529f8a2e77eb270dbe15f72c8"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>isinf</b> ()</td></tr>
@@ -358,7 +362,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
         <tr>
           <td class="memname"><a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::buffer </td>
           <td>(</td>
-          <td class="paramtype">const buffer&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>d</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>d</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -440,7 +444,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
         <tr>
           <td class="memname">void <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::add_col </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -476,7 +480,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
         <tr>
           <td class="memname">void <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::add_row </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -512,7 +516,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
         <tr>
           <td class="memname">void <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::atan_col </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -548,7 +552,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
         <tr>
           <td class="memname">void <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::atan_row </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -584,7 +588,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
         <tr>
           <td class="memname">void <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::copysign_col </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -620,7 +624,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
         <tr>
           <td class="memname">void <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::copysign_row </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -642,6 +646,78 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
 
 </div>
 </div>
+<a id="afe40ec6992150d11e0afd3a814ea7f1f" name="afe40ec6992150d11e0afd3a814ea7f1f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afe40ec6992150d11e0afd3a814ea7f1f">&#9670;&#160;</a></span>cyl_bessel_j_col()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::cyl_bessel_j_col </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>cyl_bessel_j col operation. </p>
+<p>Computes cyl_bessel_j(m_ij, v_j) or cyl_bessel_j(v_j, m_ij). This will resize the buffer if it needs to be.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>The other operand. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ac19f3023f47f97dee303fd6a2e1cb647" name="ac19f3023f47f97dee303fd6a2e1cb647"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac19f3023f47f97dee303fd6a2e1cb647">&#9670;&#160;</a></span>cyl_bessel_j_row()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::cyl_bessel_j_row </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>cyl_bessel_j row operation. </p>
+<p>Takes cyl_bessel_j(m_ij, v_i) or cyl_bessel_j(v_i, m_ij). This will resize the buffer if it needs to be.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>The other operand. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="a97b30248ef9a5b7b9da48822e0929d14" name="a97b30248ef9a5b7b9da48822e0929d14"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a97b30248ef9a5b7b9da48822e0929d14">&#9670;&#160;</a></span>divide_col()</h2>
 
@@ -656,7 +732,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
         <tr>
           <td class="memname">void <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::divide_col </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -692,7 +768,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
         <tr>
           <td class="memname">void <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::divide_row </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -758,7 +834,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
         <tr>
           <td class="memname">void <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::hypot_col </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -794,7 +870,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
         <tr>
           <td class="memname">void <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::hypot_row </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -828,14 +904,14 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::if_ </td>
+          <td class="memname"><a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::if_ </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>t</em></span>, </td>
+          <td class="paramtype">const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>t</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>f</em></span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>f</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -862,7 +938,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::index_column </td>
+          <td class="memname"><a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::index_column </td>
           <td>(</td>
           <td class="paramtype">const size_t</td>          <td class="paramname"><span class="paramname"><em>index</em></span>, </td>
         </tr>
@@ -903,7 +979,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::index_row </td>
+          <td class="memname"><a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::index_row </td>
           <td>(</td>
           <td class="paramtype">const size_t</td>          <td class="paramname"><span class="paramname"><em>index</em></span>, </td>
         </tr>
@@ -1126,7 +1202,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
         <tr>
           <td class="memname">void <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::min_col </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -1162,7 +1238,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
         <tr>
           <td class="memname">void <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::min_row </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -1198,7 +1274,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
         <tr>
           <td class="memname">void <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::multiply_col </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -1234,7 +1310,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
         <tr>
           <td class="memname">void <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::multiply_row </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -1268,7 +1344,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::operator! </td>
+          <td class="memname"><a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::operator! </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -1300,7 +1376,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
         <tr>
           <td class="memname">void <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::pow_col </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -1336,7 +1412,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
         <tr>
           <td class="memname">void <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::pow_row </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -1442,7 +1518,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
         <tr>
           <td class="memname">void <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::subtract_col </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -1478,7 +1554,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
         <tr>
           <td class="memname">void <a class="el" href="classbackend_1_1buffer.html">backend::buffer</a>&lt; T &gt;::subtract_row </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="#a53bb9f0b588bf60c0a25d92a3723f9c0">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="classbuffer.html">buffer</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>

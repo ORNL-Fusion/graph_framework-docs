@@ -1,6 +1,11 @@
 var special__functions_8hpp =
 [
     [ "complex_type", "special__functions_8hpp.html#a24e9408d4d3f891e39214bd02b1bc1c3", null ],
+    [ "special::bessel_jn", "namespacespecial.html#ac7e9d63e3a0ff752a7be83681afbfd8f", null ],
+    [ "special::bessel_jn_work", "namespacespecial.html#a09dedd26865a383e5a63f77a07efc3b8", null ],
+    [ "special::cyl_bessel_ij_series", "namespacespecial.html#af508334f445c71b0c169f596ed33c075", null ],
+    [ "special::cyl_bessel_j", "namespacespecial.html#aa8ebfab5ebf6f52d502fb38ddc1dab8a", null ],
+    [ "special::cyl_bessel_jn_asymp", "namespacespecial.html#abd1b9919ff29521e54fe0678fcb10015", null ],
     [ "special::erf_complex", "namespacespecial.html#a8ce757af89efe1eb7d5d7e2db3417d2a", null ],
     [ "special::erfcx", "namespacespecial.html#a10f528f21ccf35bdd62313a27a82dfae", null ],
     [ "special::erfcx", "namespacespecial.html#a525036c1afeb664e7f05413aa1e64343", null ],

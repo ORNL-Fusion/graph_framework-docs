@@ -14,6 +14,7 @@ var backend_8hpp =
     [ "row_op", "backend_8hpp.html#a6922349e75c0c52c04687bfb6c910f04", null ],
     [ "backend::atan", "namespacebackend.html#a77587c1f530f3aaf1722ae3a26143c6d", null ],
     [ "backend::copysign", "namespacebackend.html#aeb49009a8e50c7fd3ee5d0ad4b20b9c7", null ],
+    [ "backend::cyl_bessel_j", "namespacebackend.html#a25cddaf5bce860f781023509c8ad07e7", null ],
     [ "backend::fma", "namespacebackend.html#a07b983b9ede20904a6a0c6ff783ba5b5", null ],
     [ "backend::hypot", "namespacebackend.html#aedb8028cd6f07b7ca51a1ebc96515667", null ],
     [ "backend::max", "namespacebackend.html#a63b5cd19a61729666865b65911e7411f", null ],

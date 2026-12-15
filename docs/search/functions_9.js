@@ -8,9 +8,10 @@ var searchData=
   ['less_5fthan_5fequal_5fcast_5',['less_than_equal_cast',['../namespacegraph.html#a8697790300686d831c91d440fddead91',1,'graph']]],
   ['less_5fthan_5fequal_5fnode_6',['less_than_equal_node',['../classgraph_1_1less__than__equal__node.html#ad6f993ee9beb6cb186336a96c81d16d0',1,'graph::less_than_equal_node']]],
   ['less_5fthan_5fnode_7',['less_than_node',['../classgraph_1_1less__than__node.html#a760f045c87815b353e3aa78462542fc4',1,'graph::less_than_node']]],
-  ['linkcomponents_8',['linkComponents',['../cpu__context_8hpp.html#a72813cdeb9c64abbd194c1c16e6b7ac7',1,'cpu_context.hpp']]],
-  ['log_9',['log',['../structgraph__fortran_1_1graph__context.html#aa2a7a5d7c6ad1f8ce542365f7e2f5206',1,'graph_fortran::graph_context::log()'],['../classbackend_1_1buffer.html#a3652ee250a3db17549a855d8a07cdff7',1,'backend::buffer::log()'],['../namespacegraph.html#a15cc9036b5b69d62078b94dd9903d22a',1,'graph::log(shared_leaf&lt; T, SAFE_MATH &gt; x)']]],
-  ['log_5fcast_10',['log_cast',['../namespacegraph.html#ac5d4840ef0c7532955bf41eae31aa1e8',1,'graph']]],
-  ['log_5fnode_11',['log_node',['../classgraph_1_1log__node.html#a8b7ea7699d87dca045d09206f1087592',1,'graph::log_node']]],
-  ['loop_5fitem_12',['loop_item',['../classworkflow_1_1loop__item.html#a82e005b000a8c317cdabb8b985b22094',1,'workflow::loop_item']]]
+  ['lfactorial_8',['lfactorial',['../namespacegraph.html#a1d9f93b61f6de5825d3b129168978ba0',1,'graph']]],
+  ['linkcomponents_9',['linkComponents',['../cpu__context_8hpp.html#a72813cdeb9c64abbd194c1c16e6b7ac7',1,'cpu_context.hpp']]],
+  ['log_10',['log',['../structgraph__fortran_1_1graph__context.html#aa2a7a5d7c6ad1f8ce542365f7e2f5206',1,'graph_fortran::graph_context::log()'],['../classbackend_1_1buffer.html#a3652ee250a3db17549a855d8a07cdff7',1,'backend::buffer::log()'],['../namespacegraph.html#a15cc9036b5b69d62078b94dd9903d22a',1,'graph::log(shared_leaf&lt; T, SAFE_MATH &gt; x)']]],
+  ['log_5fcast_11',['log_cast',['../namespacegraph.html#ac5d4840ef0c7532955bf41eae31aa1e8',1,'graph']]],
+  ['log_5fnode_12',['log_node',['../classgraph_1_1log__node.html#a8b7ea7699d87dca045d09206f1087592',1,'graph::log_node']]],
+  ['loop_5fitem_13',['loop_item',['../classworkflow_1_1loop__item.html#a82e005b000a8c317cdabb8b985b22094',1,'workflow::loop_item']]]
 ];

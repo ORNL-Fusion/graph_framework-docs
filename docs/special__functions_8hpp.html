@@ -106,6 +106,7 @@ $(function(){initNavTree('special__functions_8hpp.html','',''); });
 <code>#include &lt;cmath&gt;</code><br />
 <code>#include &lt;cstdint&gt;</code><br />
 <code>#include &lt;limits&gt;</code><br />
+<code>#include &lt;numbers&gt;</code><br />
 </div>
 <p><a href="special__functions_8hpp_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
@@ -169,6 +170,21 @@ template&lt;typename T&gt; </td></tr>
 <tr class="memitem:a8e79c36d1f8048f7c492e72ff6c0fd93" id="r_a8e79c36d1f8048f7c492e72ff6c0fd93"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
 <tr class="memitem:a8e79c36d1f8048f7c492e72ff6c0fd93 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a24e9408d4d3f891e39214bd02b1bc1c3">complex_type</a>&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacespecial.html#a8e79c36d1f8048f7c492e72ff6c0fd93">special::erfi</a> (const <a class="el" href="#a24e9408d4d3f891e39214bd02b1bc1c3">complex_type</a>&lt; T &gt; z)</td></tr>
 <tr class="memdesc:a8e79c36d1f8048f7c492e72ff6c0fd93"><td class="mdescLeft">&#160;</td><td class="mdescRight">erfi(z) = -i erf(iz)  <br /></td></tr>
+<tr class="memitem:af508334f445c71b0c169f596ed33c075" id="r_af508334f445c71b0c169f596ed33c075"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:af508334f445c71b0c169f596ed33c075 template"><td class="memItemLeft" align="right" valign="top">T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacespecial.html#af508334f445c71b0c169f596ed33c075">special::cyl_bessel_ij_series</a> (const size_t nu, const T x)</td></tr>
+<tr class="memdesc:af508334f445c71b0c169f596ed33c075"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compute the cylindrical bessel function using series expansion.  <br /></td></tr>
+<tr class="memitem:abd1b9919ff29521e54fe0678fcb10015" id="r_abd1b9919ff29521e54fe0678fcb10015"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:abd1b9919ff29521e54fe0678fcb10015 template"><td class="memItemLeft" align="right" valign="top">T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacespecial.html#abd1b9919ff29521e54fe0678fcb10015">special::cyl_bessel_jn_asymp</a> (const size_t nu, const T x)</td></tr>
+<tr class="memdesc:abd1b9919ff29521e54fe0678fcb10015"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compute the asymptotic cylindrical Bessel fuction of order ν.  <br /></td></tr>
+<tr class="memitem:a09dedd26865a383e5a63f77a07efc3b8" id="r_a09dedd26865a383e5a63f77a07efc3b8"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a09dedd26865a383e5a63f77a07efc3b8 template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacespecial.html#a09dedd26865a383e5a63f77a07efc3b8">special::bessel_jn_work</a> (const uint16_t <a class="el" href="namespacespecial.html#af4fe7cc53442ddf713ef1cb8cc022f7a">i</a>, const T br, const T fp_min, T &amp;a, T &amp;bi, T &amp;dr, T &amp;di, T &amp;cr, T &amp;ci, T &amp;dlr, T &amp;dli, T &amp;p, T &amp;q)</td></tr>
+<tr class="memdesc:a09dedd26865a383e5a63f77a07efc3b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Iteration step for bessel functions.  <br /></td></tr>
+<tr class="memitem:ac7e9d63e3a0ff752a7be83681afbfd8f" id="r_ac7e9d63e3a0ff752a7be83681afbfd8f"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:ac7e9d63e3a0ff752a7be83681afbfd8f template"><td class="memItemLeft" align="right" valign="top">T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacespecial.html#ac7e9d63e3a0ff752a7be83681afbfd8f">special::bessel_jn</a> (const size_t nu, const T x)</td></tr>
+<tr class="memdesc:ac7e9d63e3a0ff752a7be83681afbfd8f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compute the bessel function.  <br /></td></tr>
+<tr class="memitem:aa8ebfab5ebf6f52d502fb38ddc1dab8a" id="r_aa8ebfab5ebf6f52d502fb38ddc1dab8a"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:aa8ebfab5ebf6f52d502fb38ddc1dab8a template"><td class="memItemLeft" align="right" valign="top">T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacespecial.html#aa8ebfab5ebf6f52d502fb38ddc1dab8a">special::cyl_bessel_j</a> (const size_t nu, const T x)</td></tr>
+<tr class="memdesc:aa8ebfab5ebf6f52d502fb38ddc1dab8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compute the cylindrical bessel function.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>

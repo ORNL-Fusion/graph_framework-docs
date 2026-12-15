@@ -265,19 +265,19 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "absorption_8hpp.html",
-"classdispersion_1_1dispersion__interface.html#a762be5369c655bdc8a1ece11979c1abc",
-"classequilibrium_1_1vmec.html#aa9774395c87cd1a53febb300968c9cfd",
-"classgraph_1_1argument__node.html#aec14a29b415e942cd08071ea14776803",
-"classgraph_1_1greater__than__node.html#a45e32c28f57ec20e9a8061c6e4b985d6",
-"classgraph_1_1log__node.html#a8bfc14b28546174101e9a81c75113d40",
-"classgraph_1_1pseudo__variable__node.html",
-"classjit_1_1context.html#a9f87ab3252ebc38b99c268abfedc5794",
-"classsolver_1_1solver__interface.html#a48c82d37f560ef4d10d337aa7b19df91",
-"conceptjit_1_1double__base.html",
-"graph__c__binding_8h.html#a1fbe6e15a1f2b98023af35febb278cb6",
-"namespaceequilibrium.html#af6cb4eb52ad26ab176efe85e91a30de9",
-"namespacegraph__fortran.html#a158629a44faadcefb01fcf48b24b61f4",
-"structgraph__c__context.html"
+"classdispersion_1_1dispersion__interface.html#a67ec7e38300f28c76fa5b07b3bf86997",
+"classequilibrium_1_1vmec.html#a6c0a0feac9f75867f3ca194741b50e45",
+"classgraph_1_1argument__node.html#a7e0ba73453d32b823507439548c2bba5",
+"classgraph_1_1fma__node.html#ad7417d363975a26492b2713ddf3df01d",
+"classgraph_1_1less__than__node.html#a0f6c4758913ec1d4604889a2e02517b0",
+"classgraph_1_1pow__node.html",
+"classgraph_1_1vector__quantity.html#a956af26f99b5652b2328d16eb471f7ba",
+"classsolver_1_1solver__interface.html#a00b1b1a3323c335f1f06ea91be6e912a",
+"classworkflow_1_1zero__item.html#a8bbf075348d0890a40ac815e7677a862",
+"graph__c__binding_8cpp.html#a9e14798f513cdf75dfdfa8c9b1c34341",
+"metal__context_8hpp_source.html",
+"namespacegraph.html#ad91137ca9740630d28333351149bd4e8",
+"piecewise_8hpp_source.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

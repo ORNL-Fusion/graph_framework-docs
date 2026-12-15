@@ -14,6 +14,8 @@ var classbackend_1_1buffer =
     [ "copysign_col", "classbackend_1_1buffer.html#a24c9e5583366f51e530c1acd6d367e89", null ],
     [ "copysign_row", "classbackend_1_1buffer.html#ac5f72dceeec2e5d8e2598945a8ee6699", null ],
     [ "cos", "classbackend_1_1buffer.html#aff1bffd64f788199641dacb912d5191e", null ],
+    [ "cyl_bessel_j_col", "classbackend_1_1buffer.html#afe40ec6992150d11e0afd3a814ea7f1f", null ],
+    [ "cyl_bessel_j_row", "classbackend_1_1buffer.html#ac19f3023f47f97dee303fd6a2e1cb647", null ],
     [ "divide_col", "classbackend_1_1buffer.html#a97b30248ef9a5b7b9da48822e0929d14", null ],
     [ "divide_row", "classbackend_1_1buffer.html#ac1ae2c9b6bbf2047cb07237f2d35cd11", null ],
     [ "erf", "classbackend_1_1buffer.html#aa14565b7ad1d3dd3b2e3bfec4d2a2c8b", null ],

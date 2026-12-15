@@ -158,6 +158,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A hypot node.  <a href="classgraph_1_1hypot__node.html#details">More...</a><br /></td></tr>
 <tr class="memitem:copysign_5Fnode" id="r_copysign_5Fnode"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classgraph_1_1copysign__node.html">copysign_node</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A copysign node.  <a href="classgraph_1_1copysign__node.html#details">More...</a><br /></td></tr>
+<tr class="memitem:cyl_5Fbessel_5Fj_5Fnode" id="r_cyl_5Fbessel_5Fj_5Fnode"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classgraph_1_1cyl__bessel__j__node.html">cyl_bessel_j_node</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cylindical Bessel function of the first kind node.  <a href="classgraph_1_1cyl__bessel__j__node.html#details">More...</a><br /></td></tr>
 <tr class="memitem:leaf_5Fnode" id="r_leaf_5Fnode"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classgraph_1_1leaf__node.html">leaf_node</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Class representing a node leaf.  <a href="classgraph_1_1leaf__node.html#details">More...</a><br /></td></tr>
 <tr class="memitem:index_5Fnode" id="r_index_5Fnode"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classgraph_1_1index__node.html">index_node</a></td></tr>
@@ -321,6 +323,10 @@ template&lt;std::floating_point T, bool SAFE_MATH = false&gt; </td></tr>
 template&lt;std::floating_point T, bool SAFE_MATH = false&gt; </td></tr>
 <tr class="memitem:ad0201653a6889a3b5beac4f53bfd2e0c template"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><b>shared_copysign</b> = std::shared_ptr&lt;<a class="el" href="classgraph_1_1copysign__node.html">copysign_node</a>&lt;T, SAFE_MATH&gt;&gt;</td></tr>
 <tr class="memdesc:ad0201653a6889a3b5beac4f53bfd2e0c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convenience type alias for shared copysign nodes. <br /></td></tr>
+<tr class="memitem:aced8d05b9a2540ca3e30fb4857957277" id="r_aced8d05b9a2540ca3e30fb4857957277"><td class="memTemplParams" colspan="2"><a id="aced8d05b9a2540ca3e30fb4857957277" name="aced8d05b9a2540ca3e30fb4857957277"></a>
+template&lt;std::floating_point T, bool SAFE_MATH = false&gt; </td></tr>
+<tr class="memitem:aced8d05b9a2540ca3e30fb4857957277 template"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><b>shared_cyl_bessel_j</b> = std::shared_ptr&lt;<a class="el" href="classgraph_1_1cyl__bessel__j__node.html">cyl_bessel_j_node</a>&lt;T, SAFE_MATH&gt;&gt;</td></tr>
+<tr class="memdesc:aced8d05b9a2540ca3e30fb4857957277"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convenience type alias for shared cyl_bessel_j nodes. <br /></td></tr>
 <tr class="memitem:a7b93b9fe51238a5ca34a1a3d9352cace" id="r_a7b93b9fe51238a5ca34a1a3d9352cace"><td class="memTemplParams" colspan="2"><a id="a7b93b9fe51238a5ca34a1a3d9352cace" name="a7b93b9fe51238a5ca34a1a3d9352cace"></a>
 template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T, bool SAFE_MATH = false&gt; </td></tr>
 <tr class="memitem:a7b93b9fe51238a5ca34a1a3d9352cace template"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><b>shared_leaf</b> = std::shared_ptr&lt;<a class="el" href="classgraph_1_1leaf__node.html">leaf_node</a>&lt;T, SAFE_MATH&gt;&gt;</td></tr>
@@ -504,22 +510,22 @@ Functions</h2></td></tr>
 <tr class="memdesc:a81dd5ffc59ae0464d513835171b2d246"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build fused multiply add node.  <br /></td></tr>
 <tr class="memitem:a02c07712b1ec6b32febd2f184143c5e1" id="r_a02c07712b1ec6b32febd2f184143c5e1"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> L, bool SAFE_MATH = false&gt; </td></tr>
 <tr class="memitem:a02c07712b1ec6b32febd2f184143c5e1 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a02c07712b1ec6b32febd2f184143c5e1">fma</a> (const L l, <a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; m, <a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; r)</td></tr>
-<tr class="memdesc:a02c07712b1ec6b32febd2f184143c5e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build divide node from two leaves.  <br /></td></tr>
+<tr class="memdesc:a02c07712b1ec6b32febd2f184143c5e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build fma node from three leaves.  <br /></td></tr>
 <tr class="memitem:a993c2203096b008220bba4513a526377" id="r_a993c2203096b008220bba4513a526377"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> M, bool SAFE_MATH = false&gt; </td></tr>
 <tr class="memitem:a993c2203096b008220bba4513a526377 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a993c2203096b008220bba4513a526377">fma</a> (<a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; l, const M m, <a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; r)</td></tr>
-<tr class="memdesc:a993c2203096b008220bba4513a526377"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build divide node from two leaves.  <br /></td></tr>
+<tr class="memdesc:a993c2203096b008220bba4513a526377"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build fma node from three leaves.  <br /></td></tr>
 <tr class="memitem:aaa1ea2d1950bd980d96e58b58051e09f" id="r_aaa1ea2d1950bd980d96e58b58051e09f"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> R, bool SAFE_MATH = false&gt; </td></tr>
 <tr class="memitem:aaa1ea2d1950bd980d96e58b58051e09f template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaa1ea2d1950bd980d96e58b58051e09f">fma</a> (<a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; l, <a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; m, const R r)</td></tr>
-<tr class="memdesc:aaa1ea2d1950bd980d96e58b58051e09f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build multiply node from two leaves.  <br /></td></tr>
+<tr class="memdesc:aaa1ea2d1950bd980d96e58b58051e09f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build fma node from three leaves.  <br /></td></tr>
 <tr class="memitem:ac9155dba7d39a7030ae9e967fb85a4eb" id="r_ac9155dba7d39a7030ae9e967fb85a4eb"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> L, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> M, bool SAFE_MATH = false&gt; </td></tr>
 <tr class="memitem:ac9155dba7d39a7030ae9e967fb85a4eb template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac9155dba7d39a7030ae9e967fb85a4eb">fma</a> (const L l, const M m, <a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; r)</td></tr>
-<tr class="memdesc:ac9155dba7d39a7030ae9e967fb85a4eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build divide node from two leaves.  <br /></td></tr>
+<tr class="memdesc:ac9155dba7d39a7030ae9e967fb85a4eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build fma node from three leaves.  <br /></td></tr>
 <tr class="memitem:ae5b6a8636a9604506935459453c7f267" id="r_ae5b6a8636a9604506935459453c7f267"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> M, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> R, bool SAFE_MATH = false&gt; </td></tr>
 <tr class="memitem:ae5b6a8636a9604506935459453c7f267 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae5b6a8636a9604506935459453c7f267">fma</a> (<a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; l, const M m, const R r)</td></tr>
-<tr class="memdesc:ae5b6a8636a9604506935459453c7f267"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build divide node from two leaves.  <br /></td></tr>
+<tr class="memdesc:ae5b6a8636a9604506935459453c7f267"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build fma node from three leaves.  <br /></td></tr>
 <tr class="memitem:ac45b8fe5928f47492af23c64bf22f660" id="r_ac45b8fe5928f47492af23c64bf22f660"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> L, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> R, bool SAFE_MATH = false&gt; </td></tr>
 <tr class="memitem:ac45b8fe5928f47492af23c64bf22f660 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac45b8fe5928f47492af23c64bf22f660">fma</a> (const L l, <a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; m, const R r)</td></tr>
-<tr class="memdesc:ac45b8fe5928f47492af23c64bf22f660"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build multiply node from two leaves.  <br /></td></tr>
+<tr class="memdesc:ac45b8fe5928f47492af23c64bf22f660"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build fma node from three leaves.  <br /></td></tr>
 <tr class="memitem:aef184a7747e4b8f6a73b150e1e1bce29" id="r_aef184a7747e4b8f6a73b150e1e1bce29"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T, bool SAFE_MATH = false&gt; </td></tr>
 <tr class="memitem:aef184a7747e4b8f6a73b150e1e1bce29 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a125d7e870a7e979a812e8312efe5ec47">shared_fma</a>&lt; T, SAFE_MATH &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aef184a7747e4b8f6a73b150e1e1bce29">fma_cast</a> (<a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; x)</td></tr>
 <tr class="memdesc:aef184a7747e4b8f6a73b150e1e1bce29"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cast to a fma node.  <br /></td></tr>
@@ -690,6 +696,24 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
 <tr class="memitem:aac7597d03c489d2a771b54dda739f279" id="r_aac7597d03c489d2a771b54dda739f279"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T, bool SAFE_MATH = false&gt; </td></tr>
 <tr class="memitem:aac7597d03c489d2a771b54dda739f279 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aac7597d03c489d2a771b54dda739f279">if_</a> (<a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; c, <a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; t, <a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; f)</td></tr>
 <tr class="memdesc:aac7597d03c489d2a771b54dda739f279"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build an if node from a condition and two leaves.  <br /></td></tr>
+<tr class="memitem:a26252ca05920f553fe14f70adb4ae396" id="r_a26252ca05920f553fe14f70adb4ae396"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> L, bool SAFE_MATH = false&gt; </td></tr>
+<tr class="memitem:a26252ca05920f553fe14f70adb4ae396 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a26252ca05920f553fe14f70adb4ae396">if_</a> (const L l, <a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; m, <a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; r)</td></tr>
+<tr class="memdesc:a26252ca05920f553fe14f70adb4ae396"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build if node from two leaves.  <br /></td></tr>
+<tr class="memitem:a0881d82b2087f0cf132a2c84adcbbd31" id="r_a0881d82b2087f0cf132a2c84adcbbd31"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> M, bool SAFE_MATH = false&gt; </td></tr>
+<tr class="memitem:a0881d82b2087f0cf132a2c84adcbbd31 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0881d82b2087f0cf132a2c84adcbbd31">if_</a> (<a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; l, const M m, <a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; r)</td></tr>
+<tr class="memdesc:a0881d82b2087f0cf132a2c84adcbbd31"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build if node from two leaves.  <br /></td></tr>
+<tr class="memitem:abcd1ed13e13f0c2580f33d7fd77d5b15" id="r_abcd1ed13e13f0c2580f33d7fd77d5b15"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> R, bool SAFE_MATH = false&gt; </td></tr>
+<tr class="memitem:abcd1ed13e13f0c2580f33d7fd77d5b15 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abcd1ed13e13f0c2580f33d7fd77d5b15">if_</a> (<a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; l, <a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; m, const R r)</td></tr>
+<tr class="memdesc:abcd1ed13e13f0c2580f33d7fd77d5b15"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build if node from two leaves.  <br /></td></tr>
+<tr class="memitem:ad550bb1b4f64fee6e42525b717b0ee3f" id="r_ad550bb1b4f64fee6e42525b717b0ee3f"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> L, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> M, bool SAFE_MATH = false&gt; </td></tr>
+<tr class="memitem:ad550bb1b4f64fee6e42525b717b0ee3f template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad550bb1b4f64fee6e42525b717b0ee3f">if_</a> (const L l, const M m, <a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; r)</td></tr>
+<tr class="memdesc:ad550bb1b4f64fee6e42525b717b0ee3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build if_ node from two leaves.  <br /></td></tr>
+<tr class="memitem:ae3ede9157c23d0c47f0e69bb9bd16d4c" id="r_ae3ede9157c23d0c47f0e69bb9bd16d4c"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> M, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> R, bool SAFE_MATH = false&gt; </td></tr>
+<tr class="memitem:ae3ede9157c23d0c47f0e69bb9bd16d4c template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae3ede9157c23d0c47f0e69bb9bd16d4c">if_</a> (<a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; l, const M m, const R r)</td></tr>
+<tr class="memdesc:ae3ede9157c23d0c47f0e69bb9bd16d4c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build if node from two leaves.  <br /></td></tr>
+<tr class="memitem:a1fd849d287e01261c97f1a0f84137270" id="r_a1fd849d287e01261c97f1a0f84137270"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> L, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> R, bool SAFE_MATH = false&gt; </td></tr>
+<tr class="memitem:a1fd849d287e01261c97f1a0f84137270 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1fd849d287e01261c97f1a0f84137270">if_</a> (const L l, <a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; m, const R r)</td></tr>
+<tr class="memdesc:a1fd849d287e01261c97f1a0f84137270"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build if_ node from two leaves.  <br /></td></tr>
 <tr class="memitem:ae8395b802a62042dfdb856e85309b7ed" id="r_ae8395b802a62042dfdb856e85309b7ed"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T, bool SAFE_MATH = false&gt; </td></tr>
 <tr class="memitem:ae8395b802a62042dfdb856e85309b7ed template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a7d3f8ec2de6cba9d120d8e0b395a416e">shared_if</a>&lt; T, SAFE_MATH &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae8395b802a62042dfdb856e85309b7ed">if_cast</a> (<a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; x)</td></tr>
 <tr class="memdesc:ae8395b802a62042dfdb856e85309b7ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cast to an if node.  <br /></td></tr>
@@ -771,6 +795,17 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
 <tr class="memitem:af9a14d5e2c6c8dea6afe94c7c5d7f910" id="r_af9a14d5e2c6c8dea6afe94c7c5d7f910"><td class="memTemplParams" colspan="2">template&lt;std::floating_point T, bool SAFE_MATH = false&gt; </td></tr>
 <tr class="memitem:af9a14d5e2c6c8dea6afe94c7c5d7f910 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ad0201653a6889a3b5beac4f53bfd2e0c">shared_copysign</a>&lt; T, SAFE_MATH &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af9a14d5e2c6c8dea6afe94c7c5d7f910">copysign_cast</a> (<a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; x)</td></tr>
 <tr class="memdesc:af9a14d5e2c6c8dea6afe94c7c5d7f910"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cast to a copysign node.  <br /></td></tr>
+<tr class="memitem:a1d9f93b61f6de5825d3b129168978ba0" id="r_a1d9f93b61f6de5825d3b129168978ba0"><td class="memItemLeft" align="right" valign="top">constexpr float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1d9f93b61f6de5825d3b129168978ba0">lfactorial</a> (const size_t x)</td></tr>
+<tr class="memdesc:a1d9f93b61f6de5825d3b129168978ba0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ln(x!) function to create constexpr for metal gpus.  <br /></td></tr>
+<tr class="memitem:a756b317cb1ff7c276a94581b3902f8fe" id="r_a756b317cb1ff7c276a94581b3902f8fe"><td class="memTemplParams" colspan="2">template&lt;std::floating_point T, bool SAFE_MATH = false&gt; </td></tr>
+<tr class="memitem:a756b317cb1ff7c276a94581b3902f8fe template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a756b317cb1ff7c276a94581b3902f8fe">cyl_bessel_j</a> (<a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; l, <a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; r)</td></tr>
+<tr class="memdesc:a756b317cb1ff7c276a94581b3902f8fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build cyl_bessel_j node.  <br /></td></tr>
+<tr class="memitem:a10de309b874b438a1731c3248b229a40" id="r_a10de309b874b438a1731c3248b229a40"><td class="memTemplParams" colspan="2">template&lt;std::floating_point T, bool SAFE_MATH = false&gt; </td></tr>
+<tr class="memitem:a10de309b874b438a1731c3248b229a40 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a10de309b874b438a1731c3248b229a40">cyl_bessel_j</a> (const size_t l, <a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; r)</td></tr>
+<tr class="memdesc:a10de309b874b438a1731c3248b229a40"><td class="mdescLeft">&#160;</td><td class="mdescRight">Build cyl_bessel_j node.  <br /></td></tr>
+<tr class="memitem:ad9769dc514d5b1a90b6fa1b9b313c8b9" id="r_ad9769dc514d5b1a90b6fa1b9b313c8b9"><td class="memTemplParams" colspan="2">template&lt;std::floating_point T, bool SAFE_MATH = false&gt; </td></tr>
+<tr class="memitem:ad9769dc514d5b1a90b6fa1b9b313c8b9 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#aced8d05b9a2540ca3e30fb4857957277">shared_cyl_bessel_j</a>&lt; T, SAFE_MATH &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad9769dc514d5b1a90b6fa1b9b313c8b9">cyl_bessel_j_cast</a> (<a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; x)</td></tr>
+<tr class="memdesc:ad9769dc514d5b1a90b6fa1b9b313c8b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cast to a cyl_bessel_j node.  <br /></td></tr>
 <tr class="memitem:ade7b500a0a100fc650a95f3b71a263cc" id="r_ade7b500a0a100fc650a95f3b71a263cc"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T, bool SAFE_MATH = false&gt; </td></tr>
 <tr class="memitem:ade7b500a0a100fc650a95f3b71a263cc template"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ade7b500a0a100fc650a95f3b71a263cc">null_leaf</a> ()</td></tr>
 <tr class="memdesc:ade7b500a0a100fc650a95f3b71a263cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a null leaf.  <br /></td></tr>
@@ -2014,7 +2049,7 @@ template&lt;std::floating_point T, <a class="el" href="conceptjit_1_1float__scal
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>copysign a reduced node. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>A reduced copysign node. </dd></dl>
 
 </div>
 </div>
@@ -2055,7 +2090,7 @@ template&lt;std::floating_point T, <a class="el" href="conceptjit_1_1float__scal
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>copysign a reduced node. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>A reduced copysign node. </dd></dl>
 
 </div>
 </div>
@@ -2095,7 +2130,7 @@ template&lt;std::floating_point T, bool SAFE_MATH = false&gt; </div>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>copysign a reduced node. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>A reduced copysign node. </dd></dl>
 
 </div>
 </div>
@@ -2187,6 +2222,114 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
   </table>
   </dd>
 </dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>Leaf node to attempt cast. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>An attempted dynamic cast. </dd></dl>
+
+</div>
+</div>
+<a id="a10de309b874b438a1731c3248b229a40" name="a10de309b874b438a1731c3248b229a40"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10de309b874b438a1731c3248b229a40">&#9670;&#160;</a></span>cyl_bessel_j() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T, bool SAFE_MATH = false&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; graph::cyl_bessel_j </td>
+          <td>(</td>
+          <td class="paramtype">const size_t</td>          <td class="paramname"><span class="paramname"><em>l</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;</td>          <td class="paramname"><span class="paramname"><em>r</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Build cyl_bessel_j node. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>Base type of the calculation. </td></tr>
+    <tr><td class="paramname">SAFE_MATH</td><td>Use <a class="el" href="general_concepts.html#general_concepts_safe_math">Safe Math</a> operations.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">l</td><td>Left branch. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">r</td><td>Right branch. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A reduced cyl_bessel_j node. </dd></dl>
+
+</div>
+</div>
+<a id="a756b317cb1ff7c276a94581b3902f8fe" name="a756b317cb1ff7c276a94581b3902f8fe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a756b317cb1ff7c276a94581b3902f8fe">&#9670;&#160;</a></span>cyl_bessel_j() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T, bool SAFE_MATH = false&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; graph::cyl_bessel_j </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;</td>          <td class="paramname"><span class="paramname"><em>l</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;</td>          <td class="paramname"><span class="paramname"><em>r</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Build cyl_bessel_j node. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>Base type of the calculation. </td></tr>
+    <tr><td class="paramname">SAFE_MATH</td><td>Use <a class="el" href="general_concepts.html#general_concepts_safe_math">Safe Math</a> operations.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">l</td><td>Left branch. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">r</td><td>Right branch. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A reduced cyl_bessel_j node. </dd></dl>
+
+</div>
+</div>
+<a id="ad9769dc514d5b1a90b6fa1b9b313c8b9" name="ad9769dc514d5b1a90b6fa1b9b313c8b9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad9769dc514d5b1a90b6fa1b9b313c8b9">&#9670;&#160;</a></span>cyl_bessel_j_cast()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T, bool SAFE_MATH = false&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#aced8d05b9a2540ca3e30fb4857957277">shared_cyl_bessel_j</a>&lt; T, SAFE_MATH &gt; graph::cyl_bessel_j_cast </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cast to a cyl_bessel_j node. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>Leaf node to attempt cast. </td></tr>
@@ -2581,7 +2724,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
       </table>
 </div><div class="memdoc">
 
-<p>Build divide node from two leaves. </p>
+<p>Build fma node from three leaves. </p>
 <p>Note use templates here to defer this so it can be used in the above classes.</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
@@ -2629,7 +2772,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
       </table>
 </div><div class="memdoc">
 
-<p>Build multiply node from two leaves. </p>
+<p>Build fma node from three leaves. </p>
 <p>Note use templates here to defer this so it can be used in the above classes.</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
@@ -2677,7 +2820,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
       </table>
 </div><div class="memdoc">
 
-<p>Build divide node from two leaves. </p>
+<p>Build fma node from three leaves. </p>
 <p>Note use templates here to defer this so it can be used in the above classes.</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
@@ -2724,7 +2867,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
       </table>
 </div><div class="memdoc">
 
-<p>Build divide node from two leaves. </p>
+<p>Build fma node from three leaves. </p>
 <p>Note use templates here to defer this so it can be used in the above classes.</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
@@ -2772,7 +2915,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
       </table>
 </div><div class="memdoc">
 
-<p>Build divide node from two leaves. </p>
+<p>Build fma node from three leaves. </p>
 <p>Note use templates here to defer this so it can be used in the above classes.</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
@@ -2819,7 +2962,7 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
       </table>
 </div><div class="memdoc">
 
-<p>Build multiply node from two leaves. </p>
+<p>Build fma node from three leaves. </p>
 <p>Note use templates here to defer this so it can be used in the above classes.</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
@@ -3218,8 +3361,151 @@ template&lt;std::floating_point T, bool SAFE_MATH = false&gt; </div>
 
 </div>
 </div>
+<a id="ad550bb1b4f64fee6e42525b717b0ee3f" name="ad550bb1b4f64fee6e42525b717b0ee3f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad550bb1b4f64fee6e42525b717b0ee3f">&#9670;&#160;</a></span>if_() <span class="overload">[1/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> L, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> M, bool SAFE_MATH = false&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; graph::if_ </td>
+          <td>(</td>
+          <td class="paramtype">const L</td>          <td class="paramname"><span class="paramname"><em>l</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const M</td>          <td class="paramname"><span class="paramname"><em>m</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;</td>          <td class="paramname"><span class="paramname"><em>r</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Build if_ node from two leaves. </p>
+<p>Note use templates here to defer this so it can be used in the above classes.</p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>Base type of the calculation. </td></tr>
+    <tr><td class="paramname">L</td><td>Float type for the constant. </td></tr>
+    <tr><td class="paramname">M</td><td>Float type for the constant. </td></tr>
+    <tr><td class="paramname">SAFE_MATH</td><td>Use <a class="el" href="general_concepts.html#general_concepts_safe_math">Safe Math</a> operations.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">l</td><td>Left branch. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m</td><td>Middle branch. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">r</td><td>Right branch. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a1fd849d287e01261c97f1a0f84137270" name="a1fd849d287e01261c97f1a0f84137270"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1fd849d287e01261c97f1a0f84137270">&#9670;&#160;</a></span>if_() <span class="overload">[2/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> L, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> R, bool SAFE_MATH = false&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; graph::if_ </td>
+          <td>(</td>
+          <td class="paramtype">const L</td>          <td class="paramname"><span class="paramname"><em>l</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;</td>          <td class="paramname"><span class="paramname"><em>m</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const R</td>          <td class="paramname"><span class="paramname"><em>r</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Build if_ node from two leaves. </p>
+<p>Note use templates here to defer this so it can be used in the above classes.</p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>Base type of the calculation. </td></tr>
+    <tr><td class="paramname">L</td><td>Float type for the constant. </td></tr>
+    <tr><td class="paramname">R</td><td>Float type for the constant. </td></tr>
+    <tr><td class="paramname">SAFE_MATH</td><td>Use <a class="el" href="general_concepts.html#general_concepts_safe_math">Safe Math</a> operations.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">l</td><td>Left branch. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m</td><td>Middle branch. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">r</td><td>Right branch. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a26252ca05920f553fe14f70adb4ae396" name="a26252ca05920f553fe14f70adb4ae396"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a26252ca05920f553fe14f70adb4ae396">&#9670;&#160;</a></span>if_() <span class="overload">[3/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> L, bool SAFE_MATH = false&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; graph::if_ </td>
+          <td>(</td>
+          <td class="paramtype">const L</td>          <td class="paramname"><span class="paramname"><em>l</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;</td>          <td class="paramname"><span class="paramname"><em>m</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;</td>          <td class="paramname"><span class="paramname"><em>r</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Build if node from two leaves. </p>
+<p>Note use templates here to defer this so it can be used in the above classes.</p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>Base type of the calculation. </td></tr>
+    <tr><td class="paramname">L</td><td>Float type for the constant. </td></tr>
+    <tr><td class="paramname">SAFE_MATH</td><td>Use <a class="el" href="general_concepts.html#general_concepts_safe_math">Safe Math</a> operations.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">l</td><td>Left branch. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m</td><td>Middle branch. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">r</td><td>Right branch. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="aac7597d03c489d2a771b54dda739f279" name="aac7597d03c489d2a771b54dda739f279"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aac7597d03c489d2a771b54dda739f279">&#9670;&#160;</a></span>if_()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aac7597d03c489d2a771b54dda739f279">&#9670;&#160;</a></span>if_() <span class="overload">[4/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -3262,6 +3548,148 @@ template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_sca
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>A reduced if node. </dd></dl>
+
+</div>
+</div>
+<a id="ae3ede9157c23d0c47f0e69bb9bd16d4c" name="ae3ede9157c23d0c47f0e69bb9bd16d4c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae3ede9157c23d0c47f0e69bb9bd16d4c">&#9670;&#160;</a></span>if_() <span class="overload">[5/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> M, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> R, bool SAFE_MATH = false&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; graph::if_ </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;</td>          <td class="paramname"><span class="paramname"><em>l</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const M</td>          <td class="paramname"><span class="paramname"><em>m</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const R</td>          <td class="paramname"><span class="paramname"><em>r</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Build if node from two leaves. </p>
+<p>Note use templates here to defer this so it can be used in the above classes.</p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>Base type of the calculation. </td></tr>
+    <tr><td class="paramname">M</td><td>Float type for the constant. </td></tr>
+    <tr><td class="paramname">R</td><td>Float type for the constant. </td></tr>
+    <tr><td class="paramname">SAFE_MATH</td><td>Use <a class="el" href="general_concepts.html#general_concepts_safe_math">Safe Math</a> operations.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">l</td><td>Left branch. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m</td><td>Middle branch. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">r</td><td>Right branch. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a0881d82b2087f0cf132a2c84adcbbd31" name="a0881d82b2087f0cf132a2c84adcbbd31"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0881d82b2087f0cf132a2c84adcbbd31">&#9670;&#160;</a></span>if_() <span class="overload">[6/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> M, bool SAFE_MATH = false&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; graph::if_ </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;</td>          <td class="paramname"><span class="paramname"><em>l</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const M</td>          <td class="paramname"><span class="paramname"><em>m</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;</td>          <td class="paramname"><span class="paramname"><em>r</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Build if node from two leaves. </p>
+<p>Note use templates here to defer this so it can be used in the above classes.</p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>Base type of the calculation. </td></tr>
+    <tr><td class="paramname">M</td><td>Float type for the constant. </td></tr>
+    <tr><td class="paramname">SAFE_MATH</td><td>Use <a class="el" href="general_concepts.html#general_concepts_safe_math">Safe Math</a> operations.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">l</td><td>Left branch. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m</td><td>Middle branch. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">r</td><td>Right branch. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="abcd1ed13e13f0c2580f33d7fd77d5b15" name="abcd1ed13e13f0c2580f33d7fd77d5b15"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abcd1ed13e13f0c2580f33d7fd77d5b15">&#9670;&#160;</a></span>if_() <span class="overload">[7/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;<a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> T, <a class="el" href="conceptjit_1_1float__scalar.html">jit::float_scalar</a> R, bool SAFE_MATH = false&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt; graph::if_ </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;</td>          <td class="paramname"><span class="paramname"><em>l</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a7b93b9fe51238a5ca34a1a3d9352cace">shared_leaf</a>&lt; T, SAFE_MATH &gt;</td>          <td class="paramname"><span class="paramname"><em>m</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const R</td>          <td class="paramname"><span class="paramname"><em>r</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Build if node from two leaves. </p>
+<p>Note use templates here to defer this so it can be used in the above classes.</p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>Base type of the calculation. </td></tr>
+    <tr><td class="paramname">R</td><td>Float type for the constant. </td></tr>
+    <tr><td class="paramname">SAFE_MATH</td><td>Use <a class="el" href="general_concepts.html#general_concepts_safe_math">Safe Math</a> operations.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">l</td><td>Left branch. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m</td><td>Middle branch. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">r</td><td>Right branch. </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -4137,6 +4565,40 @@ template&lt;std::floating_point T, bool SAFE_MATH = false&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>An attempted dynamic cast. </dd></dl>
+
+</div>
+</div>
+<a id="a1d9f93b61f6de5825d3b129168978ba0" name="a1d9f93b61f6de5825d3b129168978ba0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1d9f93b61f6de5825d3b129168978ba0">&#9670;&#160;</a></span>lfactorial()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float graph::lfactorial </td>
+          <td>(</td>
+          <td class="paramtype">const size_t</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Ln(x!) function to create constexpr for metal gpus. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>The argument. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Ln(x!) </dd></dl>
 
 </div>
 </div>
